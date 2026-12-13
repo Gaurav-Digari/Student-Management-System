@@ -1,7 +1,11 @@
+body{
+  background-color:#EEF2F7;
+}
 .head{
  background-color: #0D3474E5;
   width: 80rem;
   margin-inline: auto;
+  border-radius: 10px;
 }
 
 .heading{
@@ -79,4 +83,85 @@ background-color: black;
   color:#5D5D5D;
   text-align: center;
 
+}
+
+.studiv{
+ background-color:#FFFFFF;
+  width: 80rem;
+  margin-inline:auto;
+  border-radius: 10px;
+}
+
+
+  
+.sul, .dul {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    align-items: center;
+     color: #374151;
+}
+
+.dul {
+    align-items: start;
+    color: #1F2937;
+}
+.sli
+{
+  
+  list-style-type: none;
+}
+
+
+.shead{
+padding-top: 15px;
+  padding-left: 10px;
+   color: #111111;
+}
+
+.eli
+{
+  list-style-type: none;
+  margin: 5px 0 0 0;
+  color: #6B7280;
+  
+}
+
+.hli
+{
+   margin: 0;
+  color: #1F2937;
+}
+
+
+.btn2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.edit-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 16px;
+    padding: 5px 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 20px;
+    background-color: white;
+    cursor: pointer;
+    color: #6B7280;
+}
+.ht{
+  color:#646464;
+  margin-left: -9px;
+  padding: 24px;
+
+}
+
+.column-heading {
+    color: #374151;
+}
+
+.student-course {
+    color: #1F2937;
 }
