@@ -1,23 +1,16 @@
-import { useEffect, useState } from "react"
-import { Trash2 ,Pencil } from "lucide-react";
+import { useNavigate } from "react-router";
+import { Trash2, Pencil } from "lucide-react";
 export default function Students({students , setStudents})
 {
-const url='http://localhost:3000/students'
-const Display=async ()=>
-{
-    let response=await fetch(url)
-    response= await response.json()
-    setStudents(response)
-}
-
-useEffect(()=>
-{
-    Display()
-},[])
+    const navigate=useNavigate()
 
     return (
     <div className="studiv">
-        <h1 className="shead">Student List</h1>
+        <div className="stutop">
+            <h1 className="shead">Student List</h1>
+        <button className="btn3" onClick={()=>navigate('/add-student')}>Add Student</button>
+        </div>
+        
         <ul className="sul">
             <li className="sli column-heading">Name</li>
             <li className="sli column-heading">Course</li>

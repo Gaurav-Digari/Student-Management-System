@@ -3,7 +3,7 @@ import student from "./assets/education.png";
 
 export default function Home({ students })
 {
-  const navigate=useNavigate()
+  const navigate =useNavigate()
   return(
     <div className="hdiv">
       <img style={{height:'100px'}} className='img' src={student} alt="Student Logo" />

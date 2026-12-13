@@ -165,3 +165,19 @@ padding-top: 15px;
 .student-course {
     color: #1F2937;
 }
+
+.stutop{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 25px;
+}
+
+.btn3
+{
+  padding: 10px;
+  border-radius: 10px;
+  width: 7rem;
+  background-color: #000000e8;
+  color: white;
+}
