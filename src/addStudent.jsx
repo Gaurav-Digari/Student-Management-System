@@ -2,7 +2,7 @@ import { useState } from "react"
 import { useNavigate } from "react-router";
 export default function AddStudent({ Display })
 {
-    const url="http://localhost:3000/students"
+    const url = `${import.meta.env.VITE_API_URL}/students`;
     const [name,setName]=useState('')
     const [email,setEmail]=useState('')
     const [course,setCourse]=useState('')
