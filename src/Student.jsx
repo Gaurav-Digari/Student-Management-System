@@ -5,7 +5,7 @@ export default function Students({students ,  Display})
     const navigate=useNavigate()
     const DeleteStudent= async (id)=>
     {
-        const url="http://localhost:3000/students"
+        const url = `${import.meta.env.VITE_API_URL}/students`;
         let response= await fetch(url+"/"+id,{
             method:'delete'
         })

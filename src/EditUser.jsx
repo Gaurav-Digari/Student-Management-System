@@ -3,7 +3,7 @@ import { useNavigate, useParams } from "react-router";
 export default function UpdateStudent({ Display })
 {
     const {id}=useParams()
-    const url="http://localhost:3000/students/"+id
+    const url = `${import.meta.env.VITE_API_URL}/students/${id}`;
     const [name,setName]=useState('')
     const [email,setEmail]=useState('')
     const [course,setCourse]=useState('')

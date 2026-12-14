@@ -11,7 +11,7 @@ export default function App() {
   const [students, setStudents] = useState([]);
   
 
-  const url = "http://localhost:3000/students";
+ const url = `${import.meta.env.VITE_API_URL}/students`;
   
   const Display = async () => {
     let response = await fetch(url);
