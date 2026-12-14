@@ -1,9 +1,20 @@
-import { useNavigate } from "react-router";
+import { useNavigate} from "react-router";
 import { Trash2, Pencil } from "lucide-react";
-export default function Students({students , setStudents})
+export default function Students({students ,  Display})
 {
     const navigate=useNavigate()
+    const DeleteStudent= async (id)=>
+    {
+        const url="http://localhost:3000/students"
+        let response= await fetch(url+"/"+id,{
+            method:'delete'
+        })
+        if (response.ok)
+        {
 
+            await Display();
+        }
+    }
     return (
     <div className="studiv">
         <div className="stutop">
@@ -19,15 +30,15 @@ export default function Students({students , setStudents})
         {
             students.map((item,index)=>
             (
-                <ul key={index} className="dul">
+                <ul key={item.id} className="dul">
                         <li className="sli">
                         <h3 className="hli">{item.name}</h3>
                         <p className="eli">{item.email}</p>
                         </li>
                         <li className="sli student-course">{item.course}</li>
                         <li className="sli btn2">
-                            <button className="edit-btn"> <Pencil size={14} /> Edit</button>
-                            <button> <Trash2 size={22} color="#DC2626" /></button>
+                            <button className="edit-btn"   onClick={() => navigate(`/edit-student/${item.id}`)}> <Pencil size={14}/> Edit</button>
+                            <button onClick={()=>DeleteStudent((item.id))}> <Trash2 size={22} color="#DC2626" /></button>
                         </li>
                     </ul>
             ))

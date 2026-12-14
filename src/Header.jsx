@@ -16,6 +16,7 @@ export default function Header()
                     <li className='link'><NavLink to='/'>Home</NavLink></li>
                     <li className='link'><NavLink to='/students'>Students</NavLink></li>
                     <li className='link'><NavLink to='/add-student'>Add Student</NavLink></li>
+
                 </ul>
             </div>
            

@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { useNavigate } from "react-router";
-export default function AddStudent({students,setStudents})
+export default function AddStudent({ Display })
 {
     const url="http://localhost:3000/students"
     const [name,setName]=useState('')
@@ -17,6 +17,7 @@ export default function AddStudent({students,setStudents})
     });
 
     if (response.ok) {
+        await Display();
         navigate("/students");
     }
 };
@@ -36,7 +37,7 @@ export default function AddStudent({students,setStudents})
             <input className="inp-field" onChange={(event)=>setCourse(event.target.value)} type="text" placeholder="Enter Student Course"/>
 
             <button className="btn4"  onClick={()=>Add()}>Add Student</button>
-            <button className="btn5" onClick={()=>Add()}>Cancel</button>
+            <button className="btn5" onClick={() => navigate("/students")}>Cancel</button>
             </div>
             
         </div>

@@ -11,19 +11,6 @@
       "name": "Priya Singh",
       "email": "priya@example.com",
       "course": "B.Tech"
-    },
-    {
-      "name": "Sakshi",
-      "email": "sakshi@gmail.com",
-      "course": "BBA",
-      "id": "Qc_-CXtKVNo"
-    },
-    {
-      "name": "",
-      "email": "",
-      "course": "",
-      "id": "rDuLvk2qZFM"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
